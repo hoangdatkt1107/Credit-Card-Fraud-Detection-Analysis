@@ -1,0 +1,8 @@
+feature,gain,contribution_pct,feature_label
+spend_last_24h,28245504.260661438,62.8,24h spending velocity
+amt_to_avg_amt_ratio,8110968.114483604,18.03,Personalised monetary shock
+category_risk_score,4010028.7208775254,8.92,Merchant category risk
+transactions_last_24h,3073544.0451261117,6.83,24h transaction count
+hour_of_day,691663.7216270891,1.54,Hour of day
+user_age,497163.36365394964,1.11,Cardholder age
+distance_from_home,346666.5005344256,0.77,Distance from home

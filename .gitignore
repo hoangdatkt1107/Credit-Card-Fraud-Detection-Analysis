@@ -1,0 +1,10 @@
+.DS_Store
+data/raw/fraudTest.csv
+data/processed/analytical_data.xlsx
+tableau/fact_transactions.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+docs/
